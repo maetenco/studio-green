@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Green — Arquitectura y paisajismo en Rosario</title>
+<meta name="description" content="Studio Green: estudio de arquitectura y paisajismo en Rosario. Diseñamos con conciencia ambiental y materiales sustentables, de la obra al jardín.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a href="#inicio" class="logo-link" aria-label="Studio Green — inicio">
+      <!-- LOGO PLACEHOLDER: reemplazar por logo definitivo del cliente -->
+      <img src="img/logo.webp" alt="Studio Green" class="logo-img">
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú de navegación">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-menu" id="nav-menu">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#que-hacemos">Qué hacemos</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===================== INICIO / HERO ===================== -->
+  <section id="inicio" class="hero">
+    <!-- Foto hero: puede reemplazarse por una toma dedicada del estudio -->
+    <img src="img/proyectos/casa-01.webp" alt="Casa integrada al paisaje natural, con techo verde y materiales sustentables, diseñada por Studio Green" class="hero-img" loading="eager">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content fade-in-up">
+      <p class="eyebrow">Arquitectura &amp; paisajismo en Rosario</p>
+      <h1>Diseñamos espacios que respiran junto al entorno</h1>
+      <p class="hero-text">En Studio Green pensamos cada proyecto desde la conciencia ambiental: materiales nobles y sustentables, luz natural y verde de verdad, no de catálogo. Arquitectura y paisajismo como un mismo oficio.</p>
+      <a href="#contacto" class="btn btn-primary">Contanos tu proyecto</a>
+    </div>
+  </section>
+
+  <!-- ===================== QUÉ HACEMOS ===================== -->
+  <section id="que-hacemos" class="section">
+    <div class="container">
+      <p class="eyebrow fade-in-up">Qué hacemos</p>
+      <h2 class="fade-in-up">Un proyecto, un mismo equipo</h2>
+      <p class="section-lead fade-in-up">Diseñamos la obra y el paisaje en simultáneo, no como pasos separados: mismos criterios, mismos materiales y el mismo cuidado del entorno de principio a fin.</p>
+
+      <div class="services-grid">
+        <article class="service-card fade-in-up">
+          <h3>Arquitectura</h3>
+          <p>Casas, remodelaciones y locales comerciales, diseñados con materiales sustentables y una mirada puesta en el ahorro energético y el confort a largo plazo.</p>
+          <ul>
+            <li>Casas nuevas</li>
+            <li>Remodelaciones</li>
+            <li>Locales comerciales</li>
+          </ul>
+        </article>
+        <article class="service-card fade-in-up">
+          <h3>Paisajismo</h3>
+          <p>Jardines, terrazas y patios pensados como parte de la casa, no como un agregado. Especies autóctonas, bajo mantenimiento y mucha vida.</p>
+          <ul>
+            <li>Jardines</li>
+            <li>Terrazas</li>
+            <li>Patios y espacios verdes</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROYECTOS / GALERÍA ===================== -->
+  <section id="proyectos" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow fade-in-up">Proyectos</p>
+      <h2 class="fade-in-up">La obra habla mejor que nosotros</h2>
+      <p class="section-lead fade-in-up">Una selección de proyectos terminados. Fotos reales de casas, remodelaciones, locales y jardines que hicimos con clientes como vos.</p>
+
+      <!-- FOTOS: reemplazar por las próximas tandas que envíe la clienta, manteniendo la nomenclatura img/proyectos/[categoria]-0N.webp (convertir a WebP calidad ~72-80 antes de subir) -->
+      <div class="gallery-filters fade-in-up" role="group" aria-label="Filtrar proyectos por categoría">
+        <button class="filter-btn is-active" data-filter="todos" aria-pressed="true">Todos</button>
+        <button class="filter-btn" data-filter="casa" aria-pressed="false">Casa</button>
+        <button class="filter-btn" data-filter="remodelacion" aria-pressed="false">Remodelación</button>
+        <button class="filter-btn" data-filter="local" aria-pressed="false">Local comercial</button>
+        <button class="filter-btn" data-filter="jardin" aria-pressed="false">Jardín</button>
+        <button class="filter-btn" data-filter="terraza" aria-pressed="false">Terraza</button>
+        <button class="filter-btn" data-filter="patio" aria-pressed="false">Patio</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <figure class="gallery-item fade-in-up" data-category="casa">
+          <img src="img/proyectos/casa-01.webp" alt="Casa con techo verde integrada a la vegetación, proyecto Studio Green" loading="lazy">
+          <figcaption>Casa</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="casa">
+          <img src="img/proyectos/casa-02.webp" alt="Vivienda con materiales sustentables y grandes aberturas, proyecto Studio Green" loading="lazy">
+          <figcaption>Casa</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="remodelacion">
+          <img src="img/proyectos/remodelacion-01.webp" alt="Remodelación de vivienda con criterio sustentable, proyecto Studio Green" loading="lazy">
+          <figcaption>Remodelación</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="remodelacion">
+          <img src="img/proyectos/remodelacion-02.webp" alt="Ampliación y remodelación de espacio existente, proyecto Studio Green" loading="lazy">
+          <figcaption>Remodelación</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="local">
+          <img src="img/proyectos/local-01.webp" alt="Local comercial diseñado por Studio Green con materiales naturales" loading="lazy">
+          <figcaption>Local comercial</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="local">
+          <img src="img/proyectos/local-02.webp" alt="Interior de local comercial con diseño cálido y sustentable" loading="lazy">
+          <figcaption>Local comercial</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="jardin">
+          <img src="img/proyectos/jardin-01.webp" alt="Jardín con especies autóctonas diseñado por Martín Sánchez" loading="lazy">
+          <figcaption>Jardín</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="jardin">
+          <img src="img/proyectos/jardin-02.webp" alt="Jardín residencial con vegetación variada, proyecto Studio Green" loading="lazy">
+          <figcaption>Jardín</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="terraza">
+          <img src="img/proyectos/terraza-01.webp" alt="Terraza verde con plantas y espacio de estar, proyecto Studio Green" loading="lazy">
+          <figcaption>Terraza</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="terraza">
+          <img src="img/proyectos/terraza-02.webp" alt="Terraza con deck de madera y vegetación, proyecto Studio Green" loading="lazy">
+          <figcaption>Terraza</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="patio">
+          <img src="img/proyectos/patio-01.webp" alt="Patio interno con vegetación y materiales naturales, proyecto Studio Green" loading="lazy">
+          <figcaption>Patio</figcaption>
+        </figure>
+        <figure class="gallery-item fade-in-up" data-category="patio">
+          <img src="img/proyectos/patio-02.webp" alt="Patio de estilo natural diseñado por Studio Green" loading="lazy">
+          <figcaption>Patio</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CÓMO TRABAJAMOS ===================== -->
+  <section id="como-trabajamos" class="section">
+    <div class="container">
+      <p class="eyebrow fade-in-up">Cómo trabajamos</p>
+      <h2 class="fade-in-up">Un proceso claro, de punta a punta</h2>
+      <p class="section-lead fade-in-up">Antes de escribirnos, queremos que sepas exactamente qué esperar. Así trabajamos en cada proyecto:</p>
+
+      <ol class="timeline">
+        <li class="timeline-step fade-in-up">
+          <span class="timeline-number">1</span>
+          <div class="timeline-content">
+            <h3>Charla inicial</h3>
+            <p>Nos juntamos a conversar y relevar qué necesitás: uso del espacio, gustos, presupuesto aproximado y expectativas.</p>
+          </div>
+        </li>
+        <li class="timeline-step fade-in-up">
+          <span class="timeline-number">2</span>
+          <div class="timeline-content">
+            <h3>Dos propuestas de diseño</h3>
+            <p>Te presentamos dos alternativas de diseño, cada una con su enfoque, para que puedas comparar y elegir con criterio.</p>
+          </div>
+        </li>
+        <li class="timeline-step fade-in-up">
+          <span class="timeline-number">3</span>
+          <div class="timeline-content">
+            <h3>Elección y ajustes</h3>
+            <p>Elegís la propuesta que más te representa. A partir de ahí, afinamos juntos los detalles que hagan falta.</p>
+          </div>
+        </li>
+        <li class="timeline-step fade-in-up">
+          <span class="timeline-number">4</span>
+          <div class="timeline-content">
+            <h3>Presupuesto</h3>
+            <p>Con el diseño definido, te entregamos el presupuesto detallado del proyecto completo.</p>
+          </div>
+        </li>
+        <li class="timeline-step fade-in-up">
+          <span class="timeline-number">5</span>
+          <div class="timeline-content">
+            <h3>Inicio de obra</h3>
+            <p>Arrancamos con la ejecución: obra y paisajismo coordinados por el mismo equipo, sin intermediarios.</p>
+          </div>
+        </li>
+        <li class="timeline-step fade-in-up">
+          <span class="timeline-number">6</span>
+          <div class="timeline-content">
+            <h3>Entrega final</h3>
+            <p>Te entregamos el proyecto terminado: la obra y el verde, listos para disfrutar.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== NOSOTROS ===================== -->
+  <section id="nosotros" class="section section-alt">
+    <div class="container">
+      <p class="eyebrow fade-in-up">Nosotros</p>
+      <h2 class="fade-in-up">Un equipo chico, con oficio y raíces en Rosario</h2>
+
+      <div class="team-grid">
+        <article class="team-card fade-in-up">
+          <h3>Paula Sánchez</h3>
+          <p class="team-role">Arquitecta — dirección del estudio y obra</p>
+          <!-- BIO borrador: confirmar redacción final con la clienta -->
+          <p>Paula dirige cada obra de Studio Green de punta a punta, desde el primer plano hasta la última terminación. Le interesan los proyectos que envejecen bien: materiales nobles, buena orientación y detalles pensados para el uso real, no para la foto del día de la entrega. Para ella, la sustentabilidad se decide en el primer boceto, no se agrega al final.</p>
+        </article>
+        <article class="team-card fade-in-up">
+          <h3>Martín Sánchez</h3>
+          <p class="team-role">Paisajista — jardines y espacios verdes</p>
+          <!-- BIO borrador: confirmar redacción final con la clienta -->
+          <p>Martín piensa cada jardín en función del clima, el suelo y quién lo va a disfrutar, priorizando especies autóctonas y de bajo mantenimiento. No le gustan los jardines de inauguración: le gustan los que siguen vivos y cambiando diez años después de entregados.</p>
+        </article>
+      </div>
+
+      <p class="section-lead section-lead-wide fade-in-up">Studio Green es un estudio chico, y así lo elegimos: preferimos acompañar de cerca cada obra antes que multiplicar proyectos. Trabajamos con materiales sustentables y tomamos decisiones pensadas para durar, no para la foto del día de la entrega.</p>
+    </div>
+  </section>
+
+  <!-- ===================== INSTAGRAM ===================== -->
+  <section id="instagram" class="section">
+    <div class="container">
+      <p class="eyebrow fade-in-up">Seguinos</p>
+      <h2 class="fade-in-up">Más proyectos en Instagram</h2>
+      <p class="section-lead fade-in-up">Compartimos avances de obra, plantas y detalles del día a día del estudio. Sumate a la comunidad.</p>
+
+      <!-- Grilla estilo feed reutilizando fotos de proyectos; reemplazar por capturas reales del feed de @studiogreen cuando estén disponibles -->
+      <div class="insta-grid">
+        <img src="img/proyectos/casa-01.webp" alt="Publicación de Instagram de Studio Green: casa con techo verde" loading="lazy">
+        <img src="img/proyectos/jardin-01.webp" alt="Publicación de Instagram de Studio Green: jardín con especies autóctonas" loading="lazy">
+        <img src="img/proyectos/terraza-01.webp" alt="Publicación de Instagram de Studio Green: terraza verde" loading="lazy">
+        <img src="img/proyectos/local-01.webp" alt="Publicación de Instagram de Studio Green: local comercial" loading="lazy">
+        <img src="img/proyectos/patio-01.webp" alt="Publicación de Instagram de Studio Green: patio interno" loading="lazy">
+        <img src="img/proyectos/remodelacion-01.webp" alt="Publicación de Instagram de Studio Green: remodelación" loading="lazy">
+      </div>
+
+      <!-- Usuario de Instagram a confirmar con la clienta -->
+      <div class="insta-cta fade-in-up">
+        <a href="https://instagram.com/studiogreen" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Seguinos en Instagram @studiogreen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRESUPUESTO (sin precios) ===================== -->
+  <section id="presupuesto" class="section section-alt section-narrow">
+    <div class="container">
+      <p class="eyebrow fade-in-up">Sobre el presupuesto</p>
+      <h2 class="fade-in-up">Cada proyecto es un mundo</h2>
+      <p class="section-lead fade-in-up">Por eso no publicamos precios de referencia: el costo depende del terreno, los materiales, la superficie y un montón de variables propias de cada obra. Lo que sí podemos darte es un presupuesto claro y a medida, después de la charla inicial.</p>
+      <a href="#contacto" class="btn btn-primary fade-in-up">Quiero mi presupuesto</a>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <!-- FAQ borrador: confirmar con la clienta -->
+  <section id="faq" class="section">
+    <div class="container">
+      <p class="eyebrow fade-in-up">Preguntas frecuentes</p>
+      <h2 class="fade-in-up">Antes de escribirnos</h2>
+      <p class="section-lead fade-in-up">Las dudas más comunes que nos hacen antes de la charla inicial.</p>
+
+      <div class="faq-list fade-in-up">
+        <p class="faq-cat">Sobre el servicio</p>
+        <details class="faq-item">
+          <summary>¿Hacen solo arquitectura, o también paisajismo?</summary>
+          <p>Las dos cosas, con el mismo equipo: no somos solo los de las plantas, también hacemos la obra. Paula lidera la arquitectura y Martín el paisajismo, coordinados desde el primer boceto hasta la entrega final.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Trabajan solo casas nuevas o también remodelaciones y locales?</summary>
+          <p>Casas nuevas, remodelaciones y locales comerciales. En paisajismo: jardines, terrazas y patios, ya sea como parte de una obra o como proyecto independiente.</p>
+        </details>
+
+        <p class="faq-cat">Sobre el presupuesto</p>
+        <details class="faq-item">
+          <summary>¿Por qué no publican precios en la web?</summary>
+          <p>Porque cada proyecto es un mundo: el costo depende del terreno, los materiales, la superficie y las particularidades de cada obra. Preferimos darte un presupuesto real y a medida después de conocer tu proyecto en la charla inicial, en vez de una cifra genérica que después no se cumple.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cuánto tarda todo el proceso, de la primera charla a la obra terminada?</summary>
+          <p>Varía según el tamaño del proyecto. Lo que sí es fijo es el orden: charla inicial, dos propuestas de diseño, elección y ajustes, presupuesto, inicio de obra y entrega final — te lo contamos con tiempos estimados en la primera reunión.</p>
+        </details>
+
+        <p class="faq-cat">Sobre el enfoque sustentable</p>
+        <details class="faq-item">
+          <summary>¿Qué significa "materiales sustentables" en la práctica?</summary>
+          <p>Materiales nobles y de bajo impacto, orientación pensada para ahorro energético, y en paisajismo, especies autóctonas de bajo mantenimiento en vez de jardines que solo se ven bien el día de la entrega.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Un proyecto sustentable cuesta más?</summary>
+          <p>No necesariamente: pensar la sustentabilidad desde el primer boceto (no agregarla al final) suele evitar sobrecostos, además de reducir gastos de mantenimiento y energía a largo plazo.</p>
+        </details>
+
+        <p class="faq-cat">Cómo empezar</p>
+        <details class="faq-item">
+          <summary>¿Cómo los contacto y qué pasa después?</summary>
+          <p>Por WhatsApp, email o el formulario de contacto de esta web. Coordinamos una charla inicial para relevar qué necesitás, y a partir de ahí seguimos el proceso de seis pasos hasta la entrega de la obra.</p>
+        </details>
+        <details class="faq-item">
+          <summary>¿Atienden proyectos fuera de Rosario?</summary>
+          <p>El estudio trabaja con base en Rosario, con cita previa. Contanos dónde está tu proyecto y lo vemos en la charla inicial.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <p class="eyebrow fade-in-up">Contacto</p>
+      <h2 class="fade-in-up">Empecemos a conversar</h2>
+      <p class="section-lead fade-in-up">Contanos brevemente tu idea y te respondemos para coordinar la charla inicial. Así evitamos que tu consulta se pierda entre mails y mensajes.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info fade-in-up">
+          <ul>
+            <li>
+              <strong>Email</strong>
+              <!-- Pendiente: crear cuenta de email institucional de Studio Green -->
+              <a href="mailto:hola@studiogreen.com.ar">hola@studiogreen.com.ar</a>
+              <span class="pending-tag">(pendiente de crear)</span>
+            </li>
+            <li>
+              <strong>WhatsApp</strong>
+              <!-- Pendiente: crear WhatsApp Business de Studio Green. NO usar el número personal de Martín -->
+              <a href="https://wa.me/549000000000" target="_blank" rel="noopener noreferrer">Escribinos por WhatsApp</a>
+              <span class="pending-tag">(pendiente de crear)</span>
+            </li>
+            <li>
+              <strong>Ubicación</strong>
+              <span>Rosario, con cita previa</span>
+            </li>
+            <li>
+              <strong>Instagram</strong>
+              <a href="https://instagram.com/studiogreen" target="_blank" rel="noopener noreferrer">@studiogreen</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form fade-in-up" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="nombre">Nombre y apellido</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required aria-describedby="error-nombre">
+            <span class="field-error" id="error-nombre" data-error-for="nombre"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="error-email">
+            <span class="field-error" id="error-email" data-error-for="email"></span>
+          </div>
+          <div class="form-field">
+            <label for="telefono">Teléfono <span class="optional-tag">(opcional)</span></label>
+            <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+          </div>
+          <div class="form-field">
+            <label for="mensaje">Contanos tu proyecto</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required aria-describedby="error-mensaje"></textarea>
+            <span class="field-error" id="error-mensaje" data-error-for="mensaje"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar consulta</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <!-- LOGO PLACEHOLDER: reemplazar por logo definitivo del cliente -->
+      <img src="img/logo.webp" alt="Studio Green" class="footer-logo">
+      <p>Arquitectura y paisajismo con conciencia ambiental, en Rosario.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Enlaces del sitio">
+      <a href="#inicio">Inicio</a>
+      <a href="#que-hacemos">Qué hacemos</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#como-trabajamos">Cómo trabajamos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <p class="footer-copy">&copy; <span id="current-year"></span> Studio Green. Rosario, con cita previa.</p>
+  </div>
+</footer>
+
+<!-- Pendiente: reemplazar por el número de WhatsApp Business real de Studio Green (NO usar el número personal de Martín) -->
+<a href="https://wa.me/549000000000" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Escribinos por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+    <path fill="currentColor" d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.22.6 4.3 1.64 6.09L4 29l8.06-1.6a11.9 11.9 0 0 0 3.96.67C22.6 28.07 28 22.67 28 16.05 28 9.43 22.64 3 16.02 3Zm0 21.6c-1.3 0-2.58-.27-3.75-.8l-.27-.13-4.79.95.98-4.67-.17-.29A9.55 9.55 0 0 1 6.4 15.02c0-5.3 4.32-9.62 9.62-9.62 5.3 0 9.6 4.3 9.6 9.6 0 5.3-4.3 9.6-9.6 9.6Zm5.28-7.19c-.29-.14-1.7-.84-1.96-.93-.26-.1-.46-.14-.65.14-.19.29-.75.93-.92 1.12-.17.19-.34.22-.63.07-.29-.14-1.22-.45-2.33-1.44-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.5.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.14-.65-1.57-.89-2.15-.23-.56-.47-.48-.65-.49h-.55c-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.02 2.76 1.16 2.95c.14.19 2.01 3.07 4.87 4.3.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.11.55-.08 1.7-.7 1.94-1.37.24-.67.24-1.24.17-1.37-.07-.12-.26-.19-.55-.33Z"/>
+  </svg>
+</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

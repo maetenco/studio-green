@@ -1,0 +1,6 @@
+.vercel
+.claude/scheduled_tasks.lock
+
+# Originales sin optimizar, reemplazados por las versiones .webp (ver auditoría page-speed)
+img/logo.png
+img/proyectos/*.jpg
